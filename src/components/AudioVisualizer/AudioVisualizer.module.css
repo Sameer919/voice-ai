@@ -1,0 +1,31 @@
+.container {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  z-index: -1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.wave {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  transition: transform 0.1s ease-out, opacity 0.1s ease-out;
+}
+
+.speaking {
+  background-color: var(--secondary-color, #28a745);
+  animation: pulse 1.5s infinite ease-in-out;
+}
+
+@keyframes pulse {
+  0% { transform: scale(1); opacity: 0.5; }
+  50% { transform: scale(1.8); opacity: 0.1; }
+  100% { transform: scale(1); opacity: 0.5; }
+}

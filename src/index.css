@@ -1,0 +1,93 @@
+/* =========================================
+   HOTEL BOOKING VOICE AGENT – Global Styles
+   ========================================= */
+
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  /* Color palette – deep navy + gold luxury theme */
+  --clr-bg:            #07080f;
+  --clr-surface:       #0d0e1a;
+  --clr-surface-2:     #13152a;
+  --clr-surface-3:     #1b1e35;
+  --clr-border:        rgba(99, 102, 241, 0.14);
+  --clr-border-hover:  rgba(99, 102, 241, 0.35);
+
+  --clr-accent:        #6366f1;
+  --clr-accent-2:      #818cf8;
+  --clr-accent-glow:   rgba(99, 102, 241, 0.3);
+  --clr-gold:          #f59e0b;
+  --clr-gold-light:    #fcd34d;
+  --clr-gold-glow:     rgba(245, 158, 11, 0.25);
+
+  --clr-user-bubble:   #1e2048;
+  --clr-ai-bubble:     #111326;
+
+  --clr-text:          #eeeef5;
+  --clr-text-muted:    #7375a0;
+  --clr-text-subtle:   #2e3058;
+
+  --clr-mic:           #ec4899;
+  --clr-mic-glow:      rgba(236, 72, 153, 0.4);
+  --clr-success:       #10b981;
+  --clr-success-glow:  rgba(16, 185, 129, 0.25);
+  --clr-error:         #ef4444;
+
+  /* Spacing */
+  --sp-1: 4px;  --sp-2: 8px;  --sp-3: 12px;
+  --sp-4: 16px; --sp-5: 20px; --sp-6: 24px;
+  --sp-8: 32px; --sp-10: 40px;
+
+  /* Radii */
+  --r-sm: 8px; --r-md: 14px; --r-lg: 20px;
+  --r-xl: 28px; --r-full: 9999px;
+
+  /* Typography */
+  --ff: 'Inter', system-ui, sans-serif;
+  --fs-xs: 0.72rem; --fs-sm: 0.875rem;
+  --fs-md: 1rem;    --fs-lg: 1.125rem;
+  --fs-xl: 1.35rem; --fs-2xl: 1.75rem;
+
+  /* Shadows */
+  --sh-sm:   0 2px 8px rgba(0,0,0,0.5);
+  --sh-md:   0 4px 24px rgba(0,0,0,0.6);
+  --sh-glow: 0 0 32px var(--clr-accent-glow);
+
+  /* Transitions */
+  --tr-fast:   140ms ease;
+  --tr-normal: 240ms ease;
+  --tr-slow:   380ms ease;
+}
+
+html, body, #root {
+  height: 100%;
+  width: 100%;
+}
+
+body {
+  font-family: var(--ff);
+  background: var(--clr-bg);
+  color: var(--clr-text);
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+  overflow: hidden;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar { width: 4px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb {
+  background: var(--clr-text-subtle);
+  border-radius: var(--r-full);
+}
+::-webkit-scrollbar-thumb:hover { background: var(--clr-accent); }
+
+.sr-only {
+  position: absolute; width: 1px; height: 1px;
+  padding: 0; margin: -1px; overflow: hidden;
+  clip: rect(0,0,0,0); white-space: nowrap; border-width: 0;
+}

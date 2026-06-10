@@ -1,0 +1,102 @@
+.chatWindow {
+  flex: 1;
+  overflow-y: auto;
+  padding: var(--sp-5) var(--sp-5) var(--sp-3);
+  display: flex;
+  flex-direction: column;
+}
+
+/* Empty / welcome state */
+.empty {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  gap: var(--sp-4);
+  padding: var(--sp-8) var(--sp-5);
+  animation: fadeUp 0.5s ease;
+}
+
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(20px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+.emptyIcon {
+  width: 100px;
+  height: 100px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  animation: float 5s ease-in-out infinite;
+  filter: drop-shadow(0 0 24px rgba(129,140,248,0.25));
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0); }
+  50%       { transform: translateY(-12px); }
+}
+
+.emptyTitle {
+  font-size: var(--fs-xl);
+  font-weight: 700;
+  background: linear-gradient(120deg, #e0e7ff, var(--clr-gold-light));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.emptyDesc {
+  font-size: var(--fs-sm);
+  color: var(--clr-text-muted);
+  max-width: 300px;
+  line-height: 1.7;
+}
+
+.tips {
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-2);
+  width: 100%;
+  max-width: 340px;
+  margin-top: var(--sp-2);
+}
+
+.tip {
+  display: flex;
+  align-items: center;
+  gap: var(--sp-2);
+  background: var(--clr-surface-2);
+  border: 1px solid var(--clr-border);
+  border-radius: var(--r-md);
+  padding: var(--sp-2) var(--sp-3);
+  font-size: var(--fs-xs);
+  color: var(--clr-text-muted);
+  text-align: left;
+  transition: border-color var(--tr-fast), color var(--tr-fast);
+}
+.tip:hover {
+  border-color: var(--clr-border-hover);
+  color: var(--clr-text);
+}
+.tipIcon { font-size: 14px; }
+
+/* Message list */
+.list {
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-3);
+  width: 100%;
+}
+
+/* Booking summary slide-in */
+.summarySlide {
+  animation: slideIn 0.35s ease;
+}
+
+@keyframes slideIn {
+  from { opacity: 0; transform: translateY(14px); }
+  to   { opacity: 1; transform: translateY(0); }
+}

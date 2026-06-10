@@ -1,0 +1,55 @@
+.mic {
+  position: relative;
+  width: 38px;
+  height: 38px;
+  border-radius: var(--r-full);
+  background: var(--clr-surface-3);
+  border: 1px solid var(--clr-border);
+  color: var(--clr-text-muted);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: all var(--tr-fast);
+  flex-shrink: 0;
+  overflow: visible;
+}
+
+.mic:hover:not(:disabled) {
+  background: rgba(236, 72, 153, 0.12);
+  border-color: rgba(236, 72, 153, 0.4);
+  color: var(--clr-mic);
+}
+
+.mic:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+/* Active / listening state */
+.micActive {
+  background: var(--clr-mic) !important;
+  border-color: var(--clr-mic) !important;
+  color: white !important;
+  box-shadow: 0 0 18px var(--clr-mic-glow);
+}
+
+/* Ripple rings */
+.ring1,
+.ring2 {
+  position: absolute;
+  inset: 0;
+  border-radius: var(--r-full);
+  border: 2px solid var(--clr-mic);
+  animation: ripple 1.8s ease-out infinite;
+  pointer-events: none;
+}
+
+.ring2 {
+  animation-delay: 0.6s;
+}
+
+@keyframes ripple {
+  0%   { transform: scale(1);   opacity: 0.7; }
+  100% { transform: scale(2.4); opacity: 0; }
+}
